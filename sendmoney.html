@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enviar Dinero</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script defer src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script defer src="./assets/js/logica_global.js"></script>
+    <script src="./assets/js/sendmoney.js"></script>
+    <link rel="stylesheet" href="./assets/css/styles.css">
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container">
+            <a class="navbar-brand" href="login.html">Alke Wallet</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup"
+                aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+                <div class="navbar-nav ms-auto">
+                    <a class="nav-link" href="login.html">Home</a>
+                    <a class="nav-link" href="menu.html">Menu</a>
+                    <a class="nav-link" href="deposit.html">Depositos</a>
+                    <a class="nav-link active" aria-current="page" href="sendmoney.html">Enviar dinero</a>
+                    <a class="nav-link" href="transactions.html">Transacciones</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <header class="py-5 mt-5">
+        <h1 class="text-center">Enviar Dinero</h1>
+    </header>
+
+    <main class="container">
+        <section class="py-3">
+            <div class="row justify-content-center">
+                <div class="col-12 col-md-6">
+
+                    <form id="form-busqueda-contacto">
+                        <div class="mb-3">
+                            <label for="buscarContacto" class="form-label">Buscar en la agenda de
+                                transferencias:</label>
+                            <input type="text" class="form-control" name="buscarContacto" id="buscarContacto">
+                        </div>
+
+                    </form>
+
+                    <section class="py-3">
+                        <button id="btn-agregar" class="btn btn-primary">
+                            Agregar nuevo contacto
+                        </button>
+
+                        <!-- formulario contacto-->
+                        <div id="modal-contacto" class="border p-3 mt-4 d-none">
+                            <h5>Nuevo contacto</h5>
+
+                            <input id="nombre" class="form-control mb-2" placeholder="Nombre y apellido">
+                            <input id="cbu" class="form-control mb-2" placeholder="CBU">
+                            <input id="alias" class="form-control mb-2" placeholder="Alias">
+                            <input id="banco" class="form-control mb-2" placeholder="Banco">
+
+                            <button id="guardar-contacto" class="btn btn-success">
+                                Guardar
+                            </button>
+                        </div>
+
+                    </section>
+
+
+                    <section class="py-3">
+                        <h2 class="text-center">Contactos</h2>
+
+                        <div>
+                            <ul id="contactList" class="list-group">
+                                <li class="list-group-item contacto-item">
+                                    <div class="contact-info">
+                                        <span class="contact-name">John Doe</span>
+                                        <span class="contact-details">CBU: 123456789, Alias: john.doe, Banco: ABC
+                                            Bank</span>
+                                    </div>
+                                </li>
+                                <li class="list-group-item contacto-item">
+                                    <div class="contact-info">
+                                        <span class="contact-name">Jane Smith</span>
+                                        <span class="contact-details">CBU: 987654321, Alias: jane.smith, Banco: XYZ
+                                            Bank</span>
+                                    </div>
+                                </li>
+                            </ul>
+                            <div class="py-3">
+                                <button id="btn-enviar" class="btn btn-primary w-100">
+                                    Enviar dinero
+                                </button>
+
+                                <!-- formulario transferencia -->
+                                <div id="form-transferencia" class="mt-3 d-none">
+
+                                    <div class="mb-2">
+                                        <label class="form-label">Monto a transferir</label>
+                                        <input type="number" id="monto-transferencia" class="form-control">
+                                    </div>
+
+                                    <div class="mb-2">
+                                        <label class="form-label">Mensaje (opcional)</label>
+                                        <textarea id="mensaje-transferencia" class="form-control"></textarea>
+                                    </div>
+
+                                    <button id="btn-confirmar-transferencia" class="btn btn-success w-100">
+                                        Depositar
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="mb-3">
+                                <a href="menu.html" class="btn btn-secondary w-100">Volver al Menú Principal</a>
+                            </div>
+                        </div>
+
+
+                </div>
+            </div>
+        </section>
+
+
+    </main>
+
+</body>
+
+</html>

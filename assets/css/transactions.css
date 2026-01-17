@@ -1,0 +1,11 @@
+/* Ingresos */
+.ingreso {
+    color: #198754;              /* verde Bootstrap */
+    font-weight: bold;
+}
+
+/* Salidas */
+.salida {
+    color: #dc3545;              /* rojo Bootstrap */
+    font-weight: bold;
+}

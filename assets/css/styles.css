@@ -1,0 +1,66 @@
+/* ===== COLORES BASE FINTECH ===== */
+:root {
+    --color-primario: #092857;
+    --color-secundario: #6c757d;
+    --color-exito: #198754;
+    --color-error: #dc3545;
+    --color-fondo: #f8f9fa;
+    --color-texto: #212529;
+}
+
+/* ===== ESTILOS GENERALES ===== */
+body {
+    background-color: var(--color-fondo);
+    color: var(--color-texto);
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+}
+
+h1, h2, h3 {
+    color: var(--color-secundario);
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+    background-color: white;
+    border-bottom: 2px solid var(--color-primario);
+}
+
+.navbar-brand {
+    font-weight: bold;
+    color: var(--color-primario) !important;
+}
+
+/* ===== BOTONES ===== */
+.btn-primary {
+    background-color: var(--color-primario);
+    border: none;
+}
+
+.btn-primary:hover {
+    background-color: #0b5ed7;
+}
+
+.btn-success {
+    background-color: var(--color-exito);
+}
+
+.btn-danger {
+    background-color: var(--color-error);
+}
+
+/* ===== FORMULARIOS ===== */
+.form-control:focus {
+    border-color: var(--color-primario);
+    box-shadow: 0 0 0 0.2rem rgba(13,110,253,.25);
+}
+
+/* ===== MENSAJES ===== */
+.mensaje-exito {
+    color: var(--color-exito);
+    font-weight: bold;
+}
+
+.mensaje-error {
+    color: var(--color-error);
+    font-weight: bold;
+}
